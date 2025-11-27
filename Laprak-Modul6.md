@@ -79,7 +79,7 @@ int main() {
 ### Output Unguided 1 :
 
 ##### Output 
-![Screenshot Output Unguided 1](Output-Unguided1-Modul6.png)
+![Screenshot Output Unguided 1](Unguided/Output-Unguided1-Modul6.png)
 
 Pada bagian pertama, program mulai dengan membuat sebuah list kosong melalui fungsi createList(). Setelah itu, user memasukkan beberapa data kendaraan (nopol, warna, dan tahun), lalu setiap data dialokasikan menjadi node baru menggunakan alokasi(). Node tersebut dimasukkan ke akhir list menggunakan fungsi insertLast().
 Setelah seluruh data dimasukkan, program menampilkan semua isi list melalui printList(). Fungsi ini melakukan traversal dari node pertama sampai terakhir, lalu mencetak informasi kendaraan satu per satu.
@@ -106,7 +106,7 @@ if (found != NULL) {
 ### Output Unguided 2 :
 
 #### Output
-![Screenshot Output Unguided 2](Output-Unguided2-Modul6.png)
+![Screenshot Output Unguided 2](Unguided/Output-Unguided2-Modul6.png)
 
 Pada soal kedua, program meminta user memasukkan nomor polisi yang ingin dicari. Pencarian dilakukan menggunakan fungsi findElm(), yang akan melakukan scanning dari node pertama sampai akhir.
 Jika nomor polisi yang dicari ditemukan, program menampilkan detail kendaraan tersebut seperti nopol, warna, dan tahun. Namun jika tidak ditemukan, program memberitahu bahwa data yang dicari tidak ada di dalam list.
@@ -141,7 +141,7 @@ printList(L);
 ### Output Unguided 3 :
 
 ##### Output 
-![Screenshot Output Unguided 3_1](Output-Unguided3-Modul6.png)
+![Screenshot Output Unguided 3_1](Unguided/Output-Unguided3-Modul6.png)
 
 Pada nomor ketiga, user diminta memasukkan nomor polisi yang ingin dihapus. Setelah itu program kembali menggunakan findElm() untuk mencari posisi node tersebut. Jika ditemukan, fungsi deleteByNopol() memutus node tersebut dari list menggunakan operasi delete yang sesuai: deleteFirst, deleteLast, atau deleteAfter.
 Setelah node diputus, memori node dilepaskan, dan seluruh list ditampilkan kembali untuk memperlihatkan bahwa data yang bersangkutan sudah benar-benar hilang dari list.
